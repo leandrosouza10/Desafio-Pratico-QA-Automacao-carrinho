@@ -1,0 +1,14 @@
+# Ambiente virtual
+.venv/
+
+# Cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Resultados dos testes
+test-results/
+relatorio.html
+
+# Credenciais
+.env
